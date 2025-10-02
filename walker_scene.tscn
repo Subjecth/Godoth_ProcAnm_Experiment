@@ -1,0 +1,72 @@
+[gd_scene load_steps=11 format=3 uid="uid://b6nl86hecy3wv"]
+
+[ext_resource type="Script" uid="uid://d1w4bt1380i7q" path="res://WalkerController.gd" id="1_yyweg"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_yyweg"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pcxs6"]
+albedo_color = Color(0.95, 0.95, 0.75, 1)
+metallic = 0.3
+roughness = 0.7
+
+[sub_resource type="SphereMesh" id="SphereMesh_uhnc0"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vvifd"]
+size = Vector3(50, 1, 50)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mlp6d"]
+albedo_color = Color(0.25, 0.3, 0.25, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_43o4j"]
+size = Vector3(50, 1, 50)
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_qmo22"]
+sky_top_color = Color(0.5, 0.65, 1, 1)
+sky_horizon_color = Color(0.75, 0.85, 0.95, 1)
+ground_bottom_color = Color(0.2, 0.25, 0.25, 1)
+ground_horizon_color = Color(0.4, 0.45, 0.45, 1)
+
+[sub_resource type="Sky" id="Sky_jn5lm"]
+sky_material = SubResource("ProceduralSkyMaterial_qmo22")
+
+[sub_resource type="Environment" id="Environment_g3w6s"]
+background_mode = 2
+sky = SubResource("Sky_jn5lm")
+ambient_light_source = 3
+ambient_light_energy = 0.8
+
+[node name="WalkerScene" type="Node3D"]
+
+[node name="Walker" type="CharacterBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8, 0)
+script = ExtResource("1_yyweg")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Walker"]
+shape = SubResource("SphereShape3D_yyweg")
+
+[node name="BodyMesh" type="MeshInstance3D" parent="Walker"]
+material_override = SubResource("StandardMaterial3D_pcxs6")
+mesh = SubResource("SphereMesh_uhnc0")
+
+[node name="Floor" type="StaticBody3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Floor"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+shape = SubResource("BoxShape3D_vvifd")
+
+[node name="FloorMesh" type="MeshInstance3D" parent="Floor"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+material_override = SubResource("StandardMaterial3D_mlp6d")
+mesh = SubResource("BoxMesh_43o4j")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(0.70710677, 0.4055798, -0.579228, 0, 0.81915206, 0.57357645, 0.70710677, -0.4055798, 0.579228, 6, 4, 6)
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.8660254, -0.35355338, 0.35355338, 0, 0.70710677, 0.70710677, -0.5, -0.6123724, 0.6123724, 0, 0, 0)
+light_color = Color(1, 0.98, 0.95, 1)
+light_energy = 1.2
+shadow_enabled = true
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_g3w6s")

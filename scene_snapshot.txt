@@ -1,0 +1,788 @@
+└── Node3D (Node3D)
+    ├── unique_name_in_owner: false
+    ├── process_mode: 0
+    ├── process_priority: 0
+    ├── process_physics_priority: 0
+    ├── process_thread_group: 0
+    ├── physics_interpolation_mode: 0
+    ├── auto_translate_mode: 0
+    ├── editor_description: ""
+    ├── transform: [X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]
+    ├── rotation_edit_mode: 0
+    ├── rotation_order: 2
+    ├── top_level: false
+    ├── visible: true
+    ├── visibility_parent: ""
+    ├── script: generate_scene_snapshot.gd (GDScript)
+    ├── include_node_type: true
+    ├── include_owner_info: true
+    ├── ignore_internal_nodes: true
+    ├── include_properties: true
+    └── generate_snapshot_now: false
+    └── passive_marker_man (Node3D)
+        ├── unique_name_in_owner: false
+        ├── process_mode: 0
+        ├── process_priority: 0
+        ├── process_physics_priority: 0
+        ├── process_thread_group: 0
+        ├── physics_interpolation_mode: 0
+        ├── auto_translate_mode: 0
+        ├── editor_description: ""
+        ├── transform: [X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-0.052405, 0.0, -0.091658)]
+        ├── rotation_edit_mode: 0
+        ├── rotation_order: 2
+        ├── top_level: false
+        ├── visible: true
+        ├── visibility_parent: ""
+        └── script: null
+        ├── MocapGuy_HiRes_Meshes (Node3D) [owner: passive_marker_man]
+        │   ├── unique_name_in_owner: false
+        │   ├── process_mode: 0
+        │   ├── process_priority: 0
+        │   ├── process_physics_priority: 0
+        │   ├── process_thread_group: 0
+        │   ├── physics_interpolation_mode: 0
+        │   ├── auto_translate_mode: 0
+        │   ├── editor_description: ""
+        │   ├── transform: [X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]
+        │   ├── rotation_edit_mode: 0
+        │   ├── rotation_order: 2
+        │   ├── top_level: false
+        │   ├── visible: true
+        │   ├── visibility_parent: ""
+        │   └── script: null
+        ├── Skeleton3D (Skeleton3D) [owner: passive_marker_man]
+        │   ├── unique_name_in_owner: false
+        │   ├── process_mode: 0
+        │   ├── process_priority: 0
+        │   ├── process_physics_priority: 0
+        │   ├── process_thread_group: 0
+        │   ├── physics_interpolation_mode: 0
+        │   ├── auto_translate_mode: 0
+        │   ├── editor_description: ""
+        │   ├── transform: [X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]
+        │   ├── rotation_edit_mode: 0
+        │   ├── rotation_order: 2
+        │   ├── top_level: false
+        │   ├── visible: true
+        │   ├── visibility_parent: ""
+        │   ├── motion_scale: 1.0
+        │   ├── show_rest_only: false
+        │   ├── modifier_callback_mode_process: 1
+        │   ├── animate_physical_bones: true
+        │   ├── bones/0/name: "mixamorig_Hips"
+        │   ├── bones/0/parent: -1
+        │   ├── bones/0/rest: [X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.963756, -0.000355)]
+        │   ├── bones/0/enabled: true
+        │   ├── bones/0/position: (0.0, 0.963756, -0.000355)
+        │   ├── bones/0/rotation: (0, 0, 0, 1)
+        │   ├── bones/0/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/1/name: "mixamorig_Spine"
+        │   ├── bones/1/parent: 0
+        │   ├── bones/1/rest: [X: (1.0, 0.0, 0.0), Y: (0.0, 0.999948, -0.010188), Z: (0.0, 0.010188, 0.999948), O: (0.0, 0.092263, 0.015771)]
+        │   ├── bones/1/enabled: true
+        │   ├── bones/1/position: (0.0, 0.092263, 0.015771)
+        │   ├── bones/1/rotation: (-0.005094, 0, 0, 0.999987)
+        │   ├── bones/1/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/2/name: "mixamorig_Spine1"
+        │   ├── bones/2/parent: 1
+        │   ├── bones/2/rest: [X: (1.0, 0.0, 0.0), Y: (0.0, 0.996451, -0.084177), Z: (0.0, 0.084177, 0.996451), O: (0.0, 0.162548, -0.0)]
+        │   ├── bones/2/enabled: true
+        │   ├── bones/2/position: (0.0, 0.162548, -0.0)
+        │   ├── bones/2/rotation: (-0.042126, 0, 0, 0.999112)
+        │   ├── bones/2/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/3/name: "mixamorig_Spine2"
+        │   ├── bones/3/parent: 2
+        │   ├── bones/3/rest: [X: (1.0, 0.0, 0.0), Y: (0.0, 0.97812, -0.208039), Z: (0.0, 0.208039, 0.97812), O: (0.0, 0.137007, -0.0)]
+        │   ├── bones/3/enabled: true
+        │   ├── bones/3/position: (0.0, 0.137007, -0.0)
+        │   ├── bones/3/rotation: (-0.104593, 0, 0, 0.994515)
+        │   ├── bones/3/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/4/name: "mixamorig_Neck"
+        │   ├── bones/4/parent: 3
+        │   ├── bones/4/rest: [X: (1.0, 0.0, 0.0), Y: (0.0, 0.870566, 0.492052), Z: (0.0, -0.492052, 0.870566), O: (0.0, 0.145445, 0.0)]
+        │   ├── bones/4/enabled: true
+        │   ├── bones/4/position: (0.0, 0.145445, -0.0)
+        │   ├── bones/4/rotation: (0.254395, 0, 0, 0.9671)
+        │   ├── bones/4/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/5/name: "mixamorig_Head"
+        │   ├── bones/5/parent: 4
+        │   ├── bones/5/rest: [X: (1.0, 0.0, 0.0), Y: (0.0, 0.976577, -0.215166), Z: (0.0, 0.215166, 0.976577), O: (0.0, 0.044379, -0.0)]
+        │   ├── bones/5/enabled: true
+        │   ├── bones/5/position: (0.0, 0.044379, -0.0)
+        │   ├── bones/5/rotation: (-0.108219, 0, 0, 0.994127)
+        │   ├── bones/5/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/6/name: "mixamorig_HeadTop_End"
+        │   ├── bones/6/parent: 5
+        │   ├── bones/6/rest: [X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, -0.0, 1.0), O: (-0.0, 0.217493, -0.0)]
+        │   ├── bones/6/enabled: true
+        │   ├── bones/6/position: (-0.0, 0.217493, -0.0)
+        │   ├── bones/6/rotation: (0.0, 0, 0, 1)
+        │   ├── bones/6/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/7/name: "mixamorig_LeftShoulder"
+        │   ├── bones/7/parent: 3
+        │   ├── bones/7/rest: [X: (-0.142914, 0.308593, -0.940397), Y: (0.985636, -0.042006, -0.163573), Z: (-0.08998, -0.950266, -0.298157), O: (0.061442, 0.108554, -0.005695)]
+        │   ├── bones/7/enabled: true
+        │   ├── bones/7/position: (0.061442, 0.108554, -0.005695)
+        │   ├── bones/7/rotation: (0.547095, 0.59141, -0.47084, 0.359487)
+        │   ├── bones/7/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/8/name: "mixamorig_LeftArm"
+        │   ├── bones/8/parent: 7
+        │   ├── bones/8/rest: [X: (0.989651, 0.143496, -0.0), Y: (-0.142914, 0.985636, -0.08998), Z: (-0.012912, 0.089049, 0.995944), O: (-0.0, 0.124986, -0.0)]
+        │   ├── bones/8/enabled: true
+        │   ├── bones/8/position: (-0.0, 0.124986, 0.0)
+        │   ├── bones/8/rotation: (-0.044919, -0.00324, 0.071861, 0.996397)
+        │   ├── bones/8/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/9/name: "mixamorig_LeftForeArm"
+        │   ├── bones/9/parent: 8
+        │   ├── bones/9/rest: [X: (1.0, -0.0, -0.0), Y: (0.0, 1.0, -0.0), Z: (0.0, 0.0, 1.0), O: (-0.0, 0.27687, 0.0)]
+        │   ├── bones/9/enabled: true
+        │   ├── bones/9/position: (-0.0, 0.27687, 0.0)
+        │   ├── bones/9/rotation: (0, 0, 0, 1)
+        │   ├── bones/9/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/10/name: "mixamorig_LeftHand"
+        │   ├── bones/10/parent: 9
+        │   ├── bones/10/rest: [X: (1.0, 0.0, 0.0), Y: (-0.0, 1.0, -0.0), Z: (-0.0, 0.0, 1.0), O: (0.0, 0.278738, -0.0)]
+        │   ├── bones/10/enabled: true
+        │   ├── bones/10/position: (0.0, 0.278738, -0.0)
+        │   ├── bones/10/rotation: (0, 0, 0, 1)
+        │   ├── bones/10/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/11/name: "mixamorig_LeftHandThumb1"
+        │   ├── bones/11/parent: 10
+        │   ├── bones/11/rest: [X: (0.85889, 0.437771, 0.265826), Y: (-0.51216, 0.734142, 0.44579), Z: (-0.0, -0.51903, 0.854756), O: (-0.018765, 0.022844, 0.012081)]
+        │   ├── bones/11/enabled: true
+        │   ├── bones/11/position: (-0.018765, 0.022844, 0.012081)
+        │   ├── bones/11/rotation: (0.259804, -0.071581, 0.255795, 0.928411)
+        │   ├── bones/11/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/12/name: "mixamorig_LeftHandThumb2"
+        │   ├── bones/12/parent: 11
+        │   ├── bones/12/rest: [X: (0.997203, -0.074079, -0.009891), Y: (0.073873, 0.997071, -0.019782), Z: (0.011328, 0.018996, 0.999755), O: (0.0, 0.049488, -0.0)]
+        │   ├── bones/12/enabled: true
+        │   ├── bones/12/position: (0.0, 0.049488, -0.0)
+        │   ├── bones/12/rotation: (-0.009702, 0.005309, -0.037015, 0.999254)
+        │   ├── bones/12/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/13/name: "mixamorig_LeftHandThumb3"
+        │   ├── bones/13/parent: 12
+        │   ├── bones/13/rest: [X: (1.0, 0.0, -0.0), Y: (-0.0, 1.0, -0.0), Z: (0.0, 0.0, 1.0), O: (-0.0, 0.051787, 0.0)]
+        │   ├── bones/13/enabled: true
+        │   ├── bones/13/position: (-0.0, 0.051787, 0.0)
+        │   ├── bones/13/rotation: (0, 0, 0, 1)
+        │   ├── bones/13/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/14/name: "mixamorig_LeftHandThumb4"
+        │   ├── bones/14/parent: 13
+        │   ├── bones/14/rest: [X: (0.959334, 0.144697, -0.242367), Y: (-0.130394, 0.988686, 0.074141), Z: (0.250353, -0.039523, 0.967348), O: (0.0, 0.027056, 0.0)]
+        │   ├── bones/14/enabled: true
+        │   ├── bones/14/position: (0.0, 0.027056, 0.0)
+        │   ├── bones/14/rotation: (0.028722, 0.124504, 0.069512, 0.989364)
+        │   ├── bones/14/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/15/name: "mixamorig_LeftHandIndex1"
+        │   ├── bones/15/parent: 10
+        │   ├── bones/15/rest: [X: (1.0, 0.0, 0.0), Y: (-0.0, 1.0, -0.0), Z: (-0.0, 0.0, 1.0), O: (-0.022648, 0.105148, 0.002314)]
+        │   ├── bones/15/enabled: true
+        │   ├── bones/15/position: (-0.022648, 0.105148, 0.002314)
+        │   ├── bones/15/rotation: (0, 0, 0.0, 1)
+        │   ├── bones/15/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/16/name: "mixamorig_LeftHandIndex2"
+        │   ├── bones/16/parent: 15
+        │   ├── bones/16/rest: [X: (1.0, -0.0, -0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, -0.0, 1.0), O: (0.0, 0.055493, 0.0)]
+        │   ├── bones/16/enabled: true
+        │   ├── bones/16/position: (0.0, 0.055493, 0.0)
+        │   ├── bones/16/rotation: (0, 0, 0, 1)
+        │   ├── bones/16/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/17/name: "mixamorig_LeftHandIndex3"
+        │   ├── bones/17/parent: 16
+        │   ├── bones/17/rest: [X: (1.0, 0.0, -0.0), Y: (-0.0, 1.0, -0.0), Z: (0.0, 0.0, 1.0), O: (-0.0, 0.033911, -0.0)]
+        │   ├── bones/17/enabled: true
+        │   ├── bones/17/position: (-0.0, 0.033911, -0.0)
+        │   ├── bones/17/rotation: (0, 0, 0, 1)
+        │   ├── bones/17/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/18/name: "mixamorig_LeftHandIndex4"
+        │   ├── bones/18/parent: 17
+        │   ├── bones/18/rest: [X: (0.999968, 0.000043, -0.008004), Y: (0.000017, 0.999972, 0.007545), Z: (0.008004, -0.007544, 0.99994), O: (-0.0, 0.023343, 0.0)]
+        │   ├── bones/18/enabled: true
+        │   ├── bones/18/position: (-0.0, 0.023343, 0.0)
+        │   ├── bones/18/rotation: (0.003772, 0.004002, 0.000006, 0.999985)
+        │   ├── bones/18/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/19/name: "mixamorig_LeftHandMiddle1"
+        │   ├── bones/19/parent: 10
+        │   ├── bones/19/rest: [X: (1.0, 0.0, 0.0), Y: (-0.0, 1.0, 0.000003), Z: (0.0, -0.000003, 1.0), O: (-0.0, 0.104908, -0.0)]
+        │   ├── bones/19/enabled: true
+        │   ├── bones/19/position: (-0.0, 0.104908, -0.0)
+        │   ├── bones/19/rotation: (0.000001, -0.0, -0.0, 1)
+        │   ├── bones/19/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/20/name: "mixamorig_LeftHandMiddle2"
+        │   ├── bones/20/parent: 19
+        │   ├── bones/20/rest: [X: (1.0, 0.0, -0.0), Y: (0.0, 1.0, -0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.057921, 0.0)]
+        │   ├── bones/20/enabled: true
+        │   ├── bones/20/position: (0.0, 0.057921, 0.0)
+        │   ├── bones/20/rotation: (0, 0, 0, 1)
+        │   ├── bones/20/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/21/name: "mixamorig_LeftHandMiddle3"
+        │   ├── bones/21/parent: 20
+        │   ├── bones/21/rest: [X: (1.0, -0.0, 0.0), Y: (0.0, 1.0, -0.0), Z: (0.0, 0.0, 1.0), O: (-0.0, 0.037132, -0.0)]
+        │   ├── bones/21/enabled: true
+        │   ├── bones/21/position: (-0.0, 0.037132, -0.0)
+        │   ├── bones/21/rotation: (0, 0, 0, 1)
+        │   ├── bones/21/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/22/name: "mixamorig_LeftHandMiddle4"
+        │   ├── bones/22/parent: 21
+        │   ├── bones/22/rest: [X: (0.999953, -0.001282, -0.009584), Y: (0.002614, 0.990104, 0.140309), Z: (0.00931, -0.140327, 0.990061), O: (-0.0, 0.02752, 0.0)]
+        │   ├── bones/22/enabled: true
+        │   ├── bones/22/position: (-0.0, 0.02752, 0.0)
+        │   ├── bones/22/rotation: (0.070334, 0.004735, -0.000976, 0.997512)
+        │   ├── bones/22/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/23/name: "mixamorig_LeftHandRing1"
+        │   ├── bones/23/parent: 10
+        │   ├── bones/23/rest: [X: (1.0, 0.0, 0.0), Y: (-0.0, 1.0, -0.0), Z: (-0.0, 0.0, 1.0), O: (0.023141, 0.102407, 0.00046)]
+        │   ├── bones/23/enabled: true
+        │   ├── bones/23/position: (0.023141, 0.102407, 0.00046)
+        │   ├── bones/23/rotation: (0, 0, 0.0, 1)
+        │   ├── bones/23/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/24/name: "mixamorig_LeftHandRing2"
+        │   ├── bones/24/parent: 23
+        │   ├── bones/24/rest: [X: (1.0, 0.0, 0.0), Y: (-0.0, 1.0, -0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.054452, 0.0)]
+        │   ├── bones/24/enabled: true
+        │   ├── bones/24/position: (0.0, 0.054452, 0.0)
+        │   ├── bones/24/rotation: (0, 0, 0, 1)
+        │   ├── bones/24/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/25/name: "mixamorig_LeftHandRing3"
+        │   ├── bones/25/parent: 24
+        │   ├── bones/25/rest: [X: (1.0, -0.000021, 0.0), Y: (0.000021, 1.0, 0.0), Z: (-0.0, -0.0, 1.0), O: (-0.0, 0.037132, -0.0)]
+        │   ├── bones/25/enabled: true
+        │   ├── bones/25/position: (-0.0, 0.037132, -0.0)
+        │   ├── bones/25/rotation: (0, 0, -0.00001, 1)
+        │   ├── bones/25/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/26/name: "mixamorig_LeftHandRing4"
+        │   ├── bones/26/parent: 25
+        │   ├── bones/26/rest: [X: (0.999888, 0.001551, -0.014866), Y: (-0.002394, 0.998378, -0.056887), Z: (0.014753, 0.056916, 0.99827), O: (0.0, 0.022807, -0.0)]
+        │   ├── bones/26/enabled: true
+        │   ├── bones/26/position: (0.0, 0.022807, -0.0)
+        │   ├── bones/26/rotation: (-0.028463, 0.007408, 0.000987, 0.999567)
+        │   ├── bones/26/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/27/name: "mixamorig_LeftHandPinky1"
+        │   ├── bones/27/parent: 10
+        │   ├── bones/27/rest: [X: (1.0, -0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, -0.0, 1.0), O: (0.044185, 0.098203, 0.002097)]
+        │   ├── bones/27/enabled: true
+        │   ├── bones/27/position: (0.044185, 0.098203, 0.002097)
+        │   ├── bones/27/rotation: (0, 0, 0, 1)
+        │   ├── bones/27/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/28/name: "mixamorig_LeftHandPinky2"
+        │   ├── bones/28/parent: 27
+        │   ├── bones/28/rest: [X: (1.0, 0.0, 0.0), Y: (-0.0, 1.0, -0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.036763, 0.0)]
+        │   ├── bones/28/enabled: true
+        │   ├── bones/28/position: (0.0, 0.036763, -0.0)
+        │   ├── bones/28/rotation: (0, 0, 0, 1)
+        │   ├── bones/28/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/29/name: "mixamorig_LeftHandPinky3"
+        │   ├── bones/29/parent: 28
+        │   ├── bones/29/rest: [X: (1.0, -0.0, -0.0), Y: (0.0, 1.0, -0.0), Z: (0.0, 0.0, 1.0), O: (-0.0, 0.028113, -0.0)]
+        │   ├── bones/29/enabled: true
+        │   ├── bones/29/position: (-0.0, 0.028113, -0.0)
+        │   ├── bones/29/rotation: (0, 0, 0, 1)
+        │   ├── bones/29/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/30/name: "mixamorig_LeftHandPinky4"
+        │   ├── bones/30/parent: 29
+        │   ├── bones/30/rest: [X: (0.999964, -0.001136, -0.008352), Y: (0.001818, 0.996627, 0.082048), Z: (0.008231, -0.08206, 0.996593), O: (-0.0, 0.016595, 0.0)]
+        │   ├── bones/30/enabled: true
+        │   ├── bones/30/position: (-0.0, 0.016595, 0.0)
+        │   ├── bones/30/rotation: (0.041062, 0.004149, -0.000739, 0.999148)
+        │   ├── bones/30/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/31/name: "mixamorig_RightShoulder"
+        │   ├── bones/31/parent: 3
+        │   ├── bones/31/rest: [X: (-0.142869, -0.308588, 0.940405), Y: (-0.985645, -0.041994, -0.163522), Z: (0.089953, -0.950269, -0.298158), O: (-0.061402, 0.108554, -0.005695)]
+        │   ├── bones/31/enabled: true
+        │   ├── bones/31/position: (-0.061402, 0.108554, -0.005695)
+        │   ├── bones/31/rotation: (-0.547102, 0.591404, -0.470825, -0.359506)
+        │   ├── bones/31/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/32/name: "mixamorig_RightArm"
+        │   ├── bones/32/parent: 31
+        │   ├── bones/32/rest: [X: (0.989657, -0.143451, 0.0), Y: (0.142869, 0.985645, -0.089953), Z: (0.012904, 0.089022, 0.995946), O: (-0.0, 0.125026, 0.0)]
+        │   ├── bones/32/enabled: true
+        │   ├── bones/32/position: (-0.0, 0.125026, 0.0)
+        │   ├── bones/32/rotation: (-0.044905, 0.003238, -0.071839, 0.9964)
+        │   ├── bones/32/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/33/name: "mixamorig_RightForeArm"
+        │   ├── bones/33/parent: 32
+        │   ├── bones/33/rest: [X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.27687, -0.0)]
+        │   ├── bones/33/enabled: true
+        │   ├── bones/33/position: (0.0, 0.27687, -0.0)
+        │   ├── bones/33/rotation: (0, 0, 0, 1)
+        │   ├── bones/33/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/34/name: "mixamorig_RightHand"
+        │   ├── bones/34/parent: 33
+        │   ├── bones/34/rest: [X: (1.0, 0.0, -0.0), Y: (-0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-0.0, 0.278738, -0.0)]
+        │   ├── bones/34/enabled: true
+        │   ├── bones/34/position: (-0.0, 0.278738, -0.0)
+        │   ├── bones/34/rotation: (0, 0, 0, 1)
+        │   ├── bones/34/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/35/name: "mixamorig_RightHandThumb1"
+        │   ├── bones/35/parent: 34
+        │   ├── bones/35/rest: [X: (0.894428, -0.387298, -0.223604), Y: (0.447212, 0.7746, 0.44721), Z: (-0.0, -0.499996, 0.866028), O: (0.023191, 0.025704, 0.012451)]
+        │   ├── bones/35/enabled: true
+        │   ├── bones/35/position: (0.023191, 0.025704, 0.012451)
+        │   ├── bones/35/rotation: (0.251893, 0.059464, -0.221923, 0.940087)
+        │   ├── bones/35/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/36/name: "mixamorig_RightHandThumb2"
+        │   ├── bones/36/parent: 35
+        │   ├── bones/36/rest: [X: (1.0, 0.0, -0.0), Y: (-0.0, 1.0, 0.0), Z: (0.0, -0.0, 1.0), O: (0.0, 0.045427, -0.0)]
+        │   ├── bones/36/enabled: true
+        │   ├── bones/36/position: (0.0, 0.045427, 0.0)
+        │   ├── bones/36/rotation: (0, 0, 0, 1)
+        │   ├── bones/36/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/37/name: "mixamorig_RightHandThumb3"
+        │   ├── bones/37/parent: 36
+        │   ├── bones/37/rest: [X: (1.0, -0.000005, 0.000054), Y: (0.000005, 1.0, -0.000109), Z: (-0.000054, 0.000109, 1.0), O: (-0.0, 0.050933, -0.0)]
+        │   ├── bones/37/enabled: true
+        │   ├── bones/37/position: (-0.0, 0.050933, -0.0)
+        │   ├── bones/37/rotation: (-0.000054, -0.000027, -0.000003, 1)
+        │   ├── bones/37/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/38/name: "mixamorig_RightHandThumb4"
+        │   ├── bones/38/parent: 37
+        │   ├── bones/38/rest: [X: (0.957836, -0.145419, 0.247799), Y: (0.136061, 0.989196, 0.054577), Z: (-0.253058, -0.01856, 0.967273), O: (0.0, 0.026534, -0.0)]
+        │   ├── bones/38/enabled: true
+        │   ├── bones/38/position: (0.0, 0.026534, -0.0)
+        │   ├── bones/38/rotation: (0.018483, -0.126578, -0.071136, 0.98923)
+        │   ├── bones/38/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/39/name: "mixamorig_RightHandIndex1"
+        │   ├── bones/39/parent: 34
+        │   ├── bones/39/rest: [X: (1.0, -0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (-0.0, 0.0, 1.0), O: (0.022873, 0.105773, 0.001754)]
+        │   ├── bones/39/enabled: true
+        │   ├── bones/39/position: (0.022873, 0.105773, 0.001754)
+        │   ├── bones/39/rotation: (0, 0, -0.0, 1)
+        │   ├── bones/39/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/40/name: "mixamorig_RightHandIndex2"
+        │   ├── bones/40/parent: 39
+        │   ├── bones/40/rest: [X: (1.0, -0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, -0.0, 1.0), O: (0.0, 0.053768, 0.0)]
+        │   ├── bones/40/enabled: true
+        │   ├── bones/40/position: (0.0, 0.053768, 0.0)
+        │   ├── bones/40/rotation: (0, 0, 0, 1)
+        │   ├── bones/40/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/41/name: "mixamorig_RightHandIndex3"
+        │   ├── bones/41/parent: 40
+        │   ├── bones/41/rest: [X: (1.0, -0.000017, -0.0), Y: (0.000017, 1.0, -0.000127), Z: (0.0, 0.000127, 1.0), O: (-0.0, 0.033855, -0.0)]
+        │   ├── bones/41/enabled: true
+        │   ├── bones/41/position: (-0.0, 0.033855, -0.0)
+        │   ├── bones/41/rotation: (-0.000064, 0.0, -0.000009, 1)
+        │   ├── bones/41/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/42/name: "mixamorig_RightHandIndex4"
+        │   ├── bones/42/parent: 41
+        │   ├── bones/42/rest: [X: (0.999899, 0.002729, 0.013978), Y: (-0.004369, 0.992923, 0.118683), Z: (-0.013555, -0.118732, 0.992834), O: (0.0, 0.023636, -0.0)]
+        │   ├── bones/42/enabled: true
+        │   ├── bones/42/position: (0.0, 0.023636, 0.0)
+        │   ├── bones/42/rotation: (0.059461, -0.006896, 0.001778, 0.998205)
+        │   ├── bones/42/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/43/name: "mixamorig_RightHandMiddle1"
+        │   ├── bones/43/parent: 34
+        │   ├── bones/43/rest: [X: (1.0, 0.0, -0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, -0.0, 1.0), O: (0.0, 0.107792, -0.0)]
+        │   ├── bones/43/enabled: true
+        │   ├── bones/43/position: (0.0, 0.107792, -0.0)
+        │   ├── bones/43/rotation: (0, 0, 0, 1)
+        │   ├── bones/43/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/44/name: "mixamorig_RightHandMiddle2"
+        │   ├── bones/44/parent: 43
+        │   ├── bones/44/rest: [X: (1.0, 0.0, -0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.056168, 0.0)]
+        │   ├── bones/44/enabled: true
+        │   ├── bones/44/position: (0.0, 0.056168, 0.0)
+        │   ├── bones/44/rotation: (0, 0, 0, 1)
+        │   ├── bones/44/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/45/name: "mixamorig_RightHandMiddle3"
+        │   ├── bones/45/parent: 44
+        │   ├── bones/45/rest: [X: (1.0, 0.00001, -0.0), Y: (-0.00001, 1.0, -0.000126), Z: (-0.0, 0.000126, 1.0), O: (-0.0, 0.037364, 0.0)]
+        │   ├── bones/45/enabled: true
+        │   ├── bones/45/position: (0.0, 0.037364, -0.0)
+        │   ├── bones/45/rotation: (-0.000063, -0.0, 0.000005, 1)
+        │   ├── bones/45/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/46/name: "mixamorig_RightHandMiddle4"
+        │   ├── bones/46/parent: 45
+        │   ├── bones/46/rest: [X: (0.999901, -0.003406, 0.013671), Y: (0.00452, 0.996594, -0.082336), Z: (-0.013344, 0.082389, 0.996511), O: (-0.0, 0.026915, 0.0)]
+        │   ├── bones/46/enabled: true
+        │   ├── bones/46/position: (-0.0, 0.026915, 0.0)
+        │   ├── bones/46/rotation: (-0.041217, -0.00676, -0.001983, 0.999125)
+        │   ├── bones/46/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/47/name: "mixamorig_RightHandRing1"
+        │   ├── bones/47/parent: 34
+        │   ├── bones/47/rest: [X: (1.0, -0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (-0.0, 0.0, 1.0), O: (-0.023499, 0.103919, -0.001052)]
+        │   ├── bones/47/enabled: true
+        │   ├── bones/47/position: (-0.023499, 0.103919, -0.001052)
+        │   ├── bones/47/rotation: (0, 0, -0.0, 1)
+        │   ├── bones/47/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/48/name: "mixamorig_RightHandRing2"
+        │   ├── bones/48/parent: 47
+        │   ├── bones/48/rest: [X: (1.0, 0.0, -0.0), Y: (0.0, 1.0, -0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.054013, 0.0)]
+        │   ├── bones/48/enabled: true
+        │   ├── bones/48/position: (0.0, 0.054013, -0.0)
+        │   ├── bones/48/rotation: (0, 0, 0, 1)
+        │   ├── bones/48/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/49/name: "mixamorig_RightHandRing3"
+        │   ├── bones/49/parent: 48
+        │   ├── bones/49/rest: [X: (1.0, 0.000014, -0.0), Y: (-0.000014, 1.0, -0.000128), Z: (-0.0, 0.000128, 1.0), O: (0.0, 0.033916, 0.0)]
+        │   ├── bones/49/enabled: true
+        │   ├── bones/49/position: (0.0, 0.033916, 0.0)
+        │   ├── bones/49/rotation: (-0.000064, -0.0, 0.000007, 1)
+        │   ├── bones/49/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/50/name: "mixamorig_RightHandRing4"
+        │   ├── bones/50/parent: 49
+        │   ├── bones/50/rest: [X: (0.999884, -0.000609, 0.015234), Y: (0.000816, 0.999907, -0.013589), Z: (-0.015224, 0.0136, 0.999792), O: (-0.0, 0.023532, 0.0)]
+        │   ├── bones/50/enabled: true
+        │   ├── bones/50/position: (-0.0, 0.023532, -0.0)
+        │   ├── bones/50/rotation: (-0.006798, -0.007615, -0.000356, 0.999948)
+        │   ├── bones/50/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/51/name: "mixamorig_RightHandPinky1"
+        │   ├── bones/51/parent: 34
+        │   ├── bones/51/rest: [X: (1.0, -0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (-0.0, 0.0, 1.0), O: (-0.043783, 0.09791, 0.002129)]
+        │   ├── bones/51/enabled: true
+        │   ├── bones/51/position: (-0.043783, 0.09791, 0.002129)
+        │   ├── bones/51/rotation: (0, 0, -0.0, 1)
+        │   ├── bones/51/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/52/name: "mixamorig_RightHandPinky2"
+        │   ├── bones/52/parent: 51
+        │   ├── bones/52/rest: [X: (1.0, 0.0, -0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, -0.0, 1.0), O: (0.0, 0.036528, 0.0)]
+        │   ├── bones/52/enabled: true
+        │   ├── bones/52/position: (0.0, 0.036528, 0.0)
+        │   ├── bones/52/rotation: (0, 0, 0, 1)
+        │   ├── bones/52/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/53/name: "mixamorig_RightHandPinky3"
+        │   ├── bones/53/parent: 52
+        │   ├── bones/53/rest: [X: (1.0, -0.000002, -0.0), Y: (0.000002, 1.0, -0.000127), Z: (0.0, 0.000127, 1.0), O: (-0.0, 0.02782, -0.0)]
+        │   ├── bones/53/enabled: true
+        │   ├── bones/53/position: (-0.0, 0.02782, -0.0)
+        │   ├── bones/53/rotation: (-0.000064, 0.0, -0.000001, 1)
+        │   ├── bones/53/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/54/name: "mixamorig_RightHandPinky4"
+        │   ├── bones/54/parent: 53
+        │   ├── bones/54/rest: [X: (0.999824, 0.00428, 0.018293), Y: (-0.007315, 0.985548, 0.169238), Z: (-0.017304, -0.169342, 0.985405), O: (0.0, 0.016121, -0.0)]
+        │   ├── bones/54/enabled: true
+        │   ├── bones/54/position: (0.0, 0.016121, 0.0)
+        │   ├── bones/54/rotation: (0.084956, -0.008932, 0.002909, 0.99634)
+        │   ├── bones/54/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/55/name: "mixamorig_LeftUpLeg"
+        │   ├── bones/55/parent: 0
+        │   ├── bones/55/rest: [X: (-1.0, 0.000155, 0.000002), Y: (-0.000155, -0.999912, -0.013298), Z: (0.0, -0.013298, 0.999912), O: (0.096338, -0.032733, -0.0)]
+        │   ├── bones/55/enabled: true
+        │   ├── bones/55/position: (0.096338, -0.032733, -0.0)
+        │   ├── bones/55/rotation: (0.000001, -0.006649, 0.999978, 0.000078)
+        │   ├── bones/55/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/56/name: "mixamorig_LeftLeg"
+        │   ├── bones/56/parent: 55
+        │   ├── bones/56/rest: [X: (1.0, 0.000321, -0.000006), Y: (-0.000321, 0.999268, -0.038265), Z: (-0.000006, 0.038265, 0.999268), O: (0.0, 0.417658, 0.0)]
+        │   ├── bones/56/enabled: true
+        │   ├── bones/56/position: (0.0, 0.417658, 0.0)
+        │   ├── bones/56/rotation: (-0.019136, 0.0, 0.000161, 0.999817)
+        │   ├── bones/56/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/57/name: "mixamorig_LeftFoot"
+        │   ├── bones/57/parent: 56
+        │   ├── bones/57/rest: [X: (0.999921, -0.010078, -0.007508), Y: (0.012567, 0.797082, 0.603741), Z: (-0.0001, -0.603787, 0.797145), O: (-0.0, 0.391992, -0.0)]
+        │   ├── bones/57/enabled: true
+        │   ├── bones/57/position: (0.0, 0.391992, -0.0)
+        │   ├── bones/57/rotation: (0.31847, 0.001954, -0.005972, 0.947912)
+        │   ├── bones/57/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/58/name: "mixamorig_LeftToeBase"
+        │   ├── bones/58/parent: 57
+        │   ├── bones/58/rest: [X: (0.999923, 0.012435, 0.0), Y: (-0.006987, 0.561849, 0.827211), Z: (0.010286, -0.827147, 0.561892), O: (-0.0, 0.147412, 0.0)]
+        │   ├── bones/58/enabled: true
+        │   ├── bones/58/position: (-0.0, 0.147412, 0.0)
+        │   ├── bones/58/rotation: (0.468023, 0.00291, 0.005494, 0.883694)
+        │   ├── bones/58/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/59/name: "mixamorig_LeftToe_End"
+        │   ├── bones/59/parent: 58
+        │   ├── bones/59/rest: [X: (1.0, 0.0, -0.0), Y: (-0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-0.0, 0.103293, -0.0)]
+        │   ├── bones/59/enabled: true
+        │   ├── bones/59/position: (-0.0, 0.103293, -0.0)
+        │   ├── bones/59/rotation: (0, 0, 0, 1)
+        │   ├── bones/59/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/60/name: "mixamorig_RightUpLeg"
+        │   ├── bones/60/parent: 0
+        │   ├── bones/60/rest: [X: (-1.0, 0.000155, 0.000002), Y: (-0.000155, -0.999911, -0.013333), Z: (0.0, -0.013333, 0.999911), O: (-0.096338, -0.032733, 0.0)]
+        │   ├── bones/60/enabled: true
+        │   ├── bones/60/position: (-0.096338, -0.032733, 0.0)
+        │   ├── bones/60/rotation: (0.000001, -0.006667, 0.999978, 0.000078)
+        │   ├── bones/60/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/61/name: "mixamorig_RightLeg"
+        │   ├── bones/61/parent: 60
+        │   ├── bones/61/rest: [X: (1.0, 0.000321, -0.000006), Y: (-0.000321, 0.99927, -0.038191), Z: (-0.000006, 0.038191, 0.99927), O: (-0.0, 0.417658, 0.0)]
+        │   ├── bones/61/enabled: true
+        │   ├── bones/61/position: (-0.0, 0.417658, 0.0)
+        │   ├── bones/61/rotation: (-0.019099, 0.0, 0.00016, 0.999818)
+        │   ├── bones/61/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/62/name: "mixamorig_RightFoot"
+        │   ├── bones/62/parent: 61
+        │   ├── bones/62/rest: [X: (0.999921, -0.010078, -0.007508), Y: (0.012567, 0.797105, 0.60371), Z: (-0.0001, -0.603756, 0.797169), O: (-0.0, 0.391992, 0.0)]
+        │   ├── bones/62/enabled: true
+        │   ├── bones/62/position: (-0.0, 0.391992, 0.0)
+        │   ├── bones/62/rotation: (0.318452, 0.001954, -0.005972, 0.947918)
+        │   ├── bones/62/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/63/name: "mixamorig_RightToeBase"
+        │   ├── bones/63/parent: 62
+        │   ├── bones/63/rest: [X: (0.999923, 0.012435, -0.0), Y: (-0.006987, 0.561849, 0.827211), Z: (0.010286, -0.827147, 0.561892), O: (0.0, 0.147412, 0.0)]
+        │   ├── bones/63/enabled: true
+        │   ├── bones/63/position: (-0.0, 0.147412, -0.0)
+        │   ├── bones/63/rotation: (0.468023, 0.00291, 0.005494, 0.883694)
+        │   ├── bones/63/scale: (1.0, 1.0, 1.0)
+        │   ├── bones/64/name: "mixamorig_RightToe_End"
+        │   ├── bones/64/parent: 63
+        │   ├── bones/64/rest: [X: (1.0, 0.0, 0.0), Y: (-0.0, 1.0, 0.0), Z: (-0.0, 0.0, 1.0), O: (0.0, 0.103293, 0.0)]
+        │   ├── bones/64/enabled: true
+        │   ├── bones/64/position: (0.0, 0.103293, 0.0)
+        │   ├── bones/64/rotation: (0, 0, 0, 1)
+        │   ├── bones/64/scale: (1.0, 1.0, 1.0)
+        │   └── script: null
+        │   ├── MocapGuy_Eyes (MeshInstance3D) [owner: passive_marker_man]
+        │   │   ├── unique_name_in_owner: false
+        │   │   ├── process_mode: 0
+        │   │   ├── process_priority: 0
+        │   │   ├── process_physics_priority: 0
+        │   │   ├── process_thread_group: 0
+        │   │   ├── physics_interpolation_mode: 0
+        │   │   ├── auto_translate_mode: 0
+        │   │   ├── editor_description: ""
+        │   │   ├── transform: [X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]
+        │   │   ├── rotation_edit_mode: 0
+        │   │   ├── rotation_order: 2
+        │   │   ├── top_level: false
+        │   │   ├── visible: true
+        │   │   ├── visibility_parent: ""
+        │   │   ├── layers: 1
+        │   │   ├── sorting_offset: 0.0
+        │   │   ├── sorting_use_aabb_center: true
+        │   │   ├── material_override: null
+        │   │   ├── material_overlay: null
+        │   │   ├── transparency: 0.0
+        │   │   ├── cast_shadow: 1
+        │   │   ├── extra_cull_margin: 0.0
+        │   │   ├── custom_aabb: [P: (0.0, 0.0, 0.0), S: (0.0, 0.0, 0.0)]
+        │   │   ├── lod_bias: 1.0
+        │   │   ├── ignore_occlusion_culling: false
+        │   │   ├── gi_mode: 1
+        │   │   ├── gi_lightmap_texel_scale: 1.0
+        │   │   ├── visibility_range_begin: 0.0
+        │   │   ├── visibility_range_begin_margin: 0.0
+        │   │   ├── visibility_range_end: 0.0
+        │   │   ├── visibility_range_end_margin: 0.0
+        │   │   ├── visibility_range_fade_mode: 0
+        │   │   ├── mesh: passive_marker_man.fbx::ArrayMesh_72dic (ArrayMesh)
+        │   │   ├── skin: passive_marker_man.fbx::Skin_x6bn5 (Skin)
+        │   │   ├── skeleton: ".."
+        │   │   ├── surface_material_override/0: null
+        │   │   └── script: null
+        │   ├── MocapGuy_Caruncula (MeshInstance3D) [owner: passive_marker_man]
+        │   │   ├── unique_name_in_owner: false
+        │   │   ├── process_mode: 0
+        │   │   ├── process_priority: 0
+        │   │   ├── process_physics_priority: 0
+        │   │   ├── process_thread_group: 0
+        │   │   ├── physics_interpolation_mode: 0
+        │   │   ├── auto_translate_mode: 0
+        │   │   ├── editor_description: ""
+        │   │   ├── transform: [X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]
+        │   │   ├── rotation_edit_mode: 0
+        │   │   ├── rotation_order: 2
+        │   │   ├── top_level: false
+        │   │   ├── visible: true
+        │   │   ├── visibility_parent: ""
+        │   │   ├── layers: 1
+        │   │   ├── sorting_offset: 0.0
+        │   │   ├── sorting_use_aabb_center: true
+        │   │   ├── material_override: null
+        │   │   ├── material_overlay: null
+        │   │   ├── transparency: 0.0
+        │   │   ├── cast_shadow: 1
+        │   │   ├── extra_cull_margin: 0.0
+        │   │   ├── custom_aabb: [P: (0.0, 0.0, 0.0), S: (0.0, 0.0, 0.0)]
+        │   │   ├── lod_bias: 1.0
+        │   │   ├── ignore_occlusion_culling: false
+        │   │   ├── gi_mode: 1
+        │   │   ├── gi_lightmap_texel_scale: 1.0
+        │   │   ├── visibility_range_begin: 0.0
+        │   │   ├── visibility_range_begin_margin: 0.0
+        │   │   ├── visibility_range_end: 0.0
+        │   │   ├── visibility_range_end_margin: 0.0
+        │   │   ├── visibility_range_fade_mode: 0
+        │   │   ├── mesh: passive_marker_man.fbx::ArrayMesh_mf0mm (ArrayMesh)
+        │   │   ├── skin: passive_marker_man.fbx::Skin_x6bn5 (Skin)
+        │   │   ├── skeleton: ".."
+        │   │   ├── surface_material_override/0: null
+        │   │   └── script: null
+        │   ├── MocapGuy_BrowsLashes (MeshInstance3D) [owner: passive_marker_man]
+        │   │   ├── unique_name_in_owner: false
+        │   │   ├── process_mode: 0
+        │   │   ├── process_priority: 0
+        │   │   ├── process_physics_priority: 0
+        │   │   ├── process_thread_group: 0
+        │   │   ├── physics_interpolation_mode: 0
+        │   │   ├── auto_translate_mode: 0
+        │   │   ├── editor_description: ""
+        │   │   ├── transform: [X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]
+        │   │   ├── rotation_edit_mode: 0
+        │   │   ├── rotation_order: 2
+        │   │   ├── top_level: false
+        │   │   ├── visible: true
+        │   │   ├── visibility_parent: ""
+        │   │   ├── layers: 1
+        │   │   ├── sorting_offset: 0.0
+        │   │   ├── sorting_use_aabb_center: true
+        │   │   ├── material_override: null
+        │   │   ├── material_overlay: null
+        │   │   ├── transparency: 0.0
+        │   │   ├── cast_shadow: 1
+        │   │   ├── extra_cull_margin: 0.0
+        │   │   ├── custom_aabb: [P: (0.0, 0.0, 0.0), S: (0.0, 0.0, 0.0)]
+        │   │   ├── lod_bias: 1.0
+        │   │   ├── ignore_occlusion_culling: false
+        │   │   ├── gi_mode: 1
+        │   │   ├── gi_lightmap_texel_scale: 1.0
+        │   │   ├── visibility_range_begin: 0.0
+        │   │   ├── visibility_range_begin_margin: 0.0
+        │   │   ├── visibility_range_end: 0.0
+        │   │   ├── visibility_range_end_margin: 0.0
+        │   │   ├── visibility_range_fade_mode: 0
+        │   │   ├── mesh: passive_marker_man.fbx::ArrayMesh_2inlb (ArrayMesh)
+        │   │   ├── skin: passive_marker_man.fbx::Skin_x6bn5 (Skin)
+        │   │   ├── skeleton: ".."
+        │   │   ├── surface_material_override/0: null
+        │   │   └── script: null
+        │   ├── MocapGuy_Teeth (MeshInstance3D) [owner: passive_marker_man]
+        │   │   ├── unique_name_in_owner: false
+        │   │   ├── process_mode: 0
+        │   │   ├── process_priority: 0
+        │   │   ├── process_physics_priority: 0
+        │   │   ├── process_thread_group: 0
+        │   │   ├── physics_interpolation_mode: 0
+        │   │   ├── auto_translate_mode: 0
+        │   │   ├── editor_description: ""
+        │   │   ├── transform: [X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]
+        │   │   ├── rotation_edit_mode: 0
+        │   │   ├── rotation_order: 2
+        │   │   ├── top_level: false
+        │   │   ├── visible: true
+        │   │   ├── visibility_parent: ""
+        │   │   ├── layers: 1
+        │   │   ├── sorting_offset: 0.0
+        │   │   ├── sorting_use_aabb_center: true
+        │   │   ├── material_override: null
+        │   │   ├── material_overlay: null
+        │   │   ├── transparency: 0.0
+        │   │   ├── cast_shadow: 1
+        │   │   ├── extra_cull_margin: 0.0
+        │   │   ├── custom_aabb: [P: (0.0, 0.0, 0.0), S: (0.0, 0.0, 0.0)]
+        │   │   ├── lod_bias: 1.0
+        │   │   ├── ignore_occlusion_culling: false
+        │   │   ├── gi_mode: 1
+        │   │   ├── gi_lightmap_texel_scale: 1.0
+        │   │   ├── visibility_range_begin: 0.0
+        │   │   ├── visibility_range_begin_margin: 0.0
+        │   │   ├── visibility_range_end: 0.0
+        │   │   ├── visibility_range_end_margin: 0.0
+        │   │   ├── visibility_range_fade_mode: 0
+        │   │   ├── mesh: passive_marker_man.fbx::ArrayMesh_b0d41 (ArrayMesh)
+        │   │   ├── skin: passive_marker_man.fbx::Skin_x6bn5 (Skin)
+        │   │   ├── skeleton: ".."
+        │   │   ├── surface_material_override/0: null
+        │   │   └── script: null
+        │   ├── MocapGuy_Hat (MeshInstance3D) [owner: passive_marker_man]
+        │   │   ├── unique_name_in_owner: false
+        │   │   ├── process_mode: 0
+        │   │   ├── process_priority: 0
+        │   │   ├── process_physics_priority: 0
+        │   │   ├── process_thread_group: 0
+        │   │   ├── physics_interpolation_mode: 0
+        │   │   ├── auto_translate_mode: 0
+        │   │   ├── editor_description: ""
+        │   │   ├── transform: [X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]
+        │   │   ├── rotation_edit_mode: 0
+        │   │   ├── rotation_order: 2
+        │   │   ├── top_level: false
+        │   │   ├── visible: true
+        │   │   ├── visibility_parent: ""
+        │   │   ├── layers: 1
+        │   │   ├── sorting_offset: 0.0
+        │   │   ├── sorting_use_aabb_center: true
+        │   │   ├── material_override: null
+        │   │   ├── material_overlay: null
+        │   │   ├── transparency: 0.0
+        │   │   ├── cast_shadow: 1
+        │   │   ├── extra_cull_margin: 0.0
+        │   │   ├── custom_aabb: [P: (0.0, 0.0, 0.0), S: (0.0, 0.0, 0.0)]
+        │   │   ├── lod_bias: 1.0
+        │   │   ├── ignore_occlusion_culling: false
+        │   │   ├── gi_mode: 1
+        │   │   ├── gi_lightmap_texel_scale: 1.0
+        │   │   ├── visibility_range_begin: 0.0
+        │   │   ├── visibility_range_begin_margin: 0.0
+        │   │   ├── visibility_range_end: 0.0
+        │   │   ├── visibility_range_end_margin: 0.0
+        │   │   ├── visibility_range_fade_mode: 0
+        │   │   ├── mesh: passive_marker_man.fbx::ArrayMesh_yntet (ArrayMesh)
+        │   │   ├── skin: passive_marker_man.fbx::Skin_x6bn5 (Skin)
+        │   │   ├── skeleton: ".."
+        │   │   ├── surface_material_override/0: null
+        │   │   ├── surface_material_override/1: null
+        │   │   └── script: null
+        │   └── MocapGuy_Body (MeshInstance3D) [owner: passive_marker_man]
+        │       ├── unique_name_in_owner: false
+        │       ├── process_mode: 0
+        │       ├── process_priority: 0
+        │       ├── process_physics_priority: 0
+        │       ├── process_thread_group: 0
+        │       ├── physics_interpolation_mode: 0
+        │       ├── auto_translate_mode: 0
+        │       ├── editor_description: ""
+        │       ├── transform: [X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]
+        │       ├── rotation_edit_mode: 0
+        │       ├── rotation_order: 2
+        │       ├── top_level: false
+        │       ├── visible: true
+        │       ├── visibility_parent: ""
+        │       ├── layers: 1
+        │       ├── sorting_offset: 0.0
+        │       ├── sorting_use_aabb_center: true
+        │       ├── material_override: null
+        │       ├── material_overlay: null
+        │       ├── transparency: 0.0
+        │       ├── cast_shadow: 1
+        │       ├── extra_cull_margin: 0.0
+        │       ├── custom_aabb: [P: (0.0, 0.0, 0.0), S: (0.0, 0.0, 0.0)]
+        │       ├── lod_bias: 1.0
+        │       ├── ignore_occlusion_culling: false
+        │       ├── gi_mode: 1
+        │       ├── gi_lightmap_texel_scale: 1.0
+        │       ├── visibility_range_begin: 0.0
+        │       ├── visibility_range_begin_margin: 0.0
+        │       ├── visibility_range_end: 0.0
+        │       ├── visibility_range_end_margin: 0.0
+        │       ├── visibility_range_fade_mode: 0
+        │       ├── mesh: passive_marker_man.fbx::ArrayMesh_ncooa (ArrayMesh)
+        │       ├── skin: passive_marker_man.fbx::Skin_8x2cp (Skin)
+        │       ├── skeleton: ".."
+        │       ├── surface_material_override/0: null
+        │       ├── surface_material_override/1: null
+        │       └── script: null
+        └── AnimationPlayer (AnimationPlayer) [owner: passive_marker_man]
+            ├── unique_name_in_owner: false
+            ├── process_mode: 0
+            ├── process_priority: 0
+            ├── process_physics_priority: 0
+            ├── process_thread_group: 0
+            ├── physics_interpolation_mode: 0
+            ├── auto_translate_mode: 0
+            ├── editor_description: ""
+            ├── active: true
+            ├── deterministic: false
+            ├── reset_on_save: true
+            ├── root_node: ".."
+            ├── root_motion_track: ""
+            ├── root_motion_local: false
+            ├── audio_max_polyphony: 32
+            ├── callback_mode_process: 1
+            ├── callback_mode_method: 0
+            ├── callback_mode_discrete: 1
+            ├── libraries: { &"": <AnimationLibrary#-9223369693950031304> }
+            ├── autoplay: ""
+            ├── playback_auto_capture: true
+            ├── playback_auto_capture_duration: -1.0
+            ├── playback_auto_capture_transition_type: 0
+            ├── playback_auto_capture_ease_type: 0
+            ├── playback_default_blend_time: 0.0
+            ├── speed_scale: 1.0
+            ├── movie_quit_on_finish: false
+            ├── blend_times: []
+            └── script: null

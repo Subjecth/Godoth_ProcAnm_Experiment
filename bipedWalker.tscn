@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://buio3fstvlsh0"]
+
+[ext_resource type="PackedScene" uid="uid://fqip62keiwom" path="res://Assets/Character/passive_marker_man.fbx" id="1_yd1e2"]
+
+[node name="Node3D" type="Node3D"]
+
+[node name="passive_marker_man" parent="." instance=ExtResource("1_yd1e2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.05240524, 0, -0.091658115)
+
+[editable path="passive_marker_man"]
